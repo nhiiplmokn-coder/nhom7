@@ -1,0 +1,6 @@
+{
+  "name": "Givral 1950 Bakery",
+  "description": "A luxury bakery website model for Givral Since 1950, featuring interactive carousels, product spotlights, a feature strip, custom cake customization, and premium styling with Burgundy Red, warm Cream, and elegant Gold accents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

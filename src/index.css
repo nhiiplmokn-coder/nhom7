@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Fuggles&family=Montserrat:wght@200;300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+:root {
+  --burgundy: #701b2c; /* Softer, richer, luxurious velvety rose-wine burgundy */
+  --burgundy-dark: #490b16; /* Deep dark cocoa-burgundy, very organic and warm */
+  --burgundy-light: #8f293b; /* Vibrant yet premium red rose */
+  --cream: #fbfaf7; /* Ultra premium warm ivory background, softer on the eyes */
+  --cream-deep: #f2e7d5; /* Rich warm butter cream for elegant accents */
+  --gold: #b38e46; /* Warm classic gold alloy */
+  --gold-dark: #816227; /* Deep bronze gold with stunning contrast for text/labels on cream */
+  --gold-light: #ebd8b7; /* Delicate pale gold champagne tint */
+
+  --font-fuggles: "Fuggles", cursive;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Montserrat", "Inter", sans-serif;
+}
+
+body {
+  background-color: var(--cream);
+  color: #333333;
+  font-family: var(--font-sans);
+  font-weight: 300; /* Sophisticated lightweight default */
+  overflow-x: hidden;
+}
+
+/* Elegant Editorial uppercase spacing */
+.text-uppercase, 
+.uppercase, 
+.uppercase-luxury, 
+.tracking-wider, 
+.tracking-widest {
+  letter-spacing: 0.08em !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+label, .form-label, table th, .font-sans {
+  font-family: var(--font-sans) !important;
+  font-weight: 400;
+}
+
+/* Custom Luxury Color Utility Helpers */
+.bg-burgundy { background-color: var(--burgundy) !important; }
+.bg-burgundy-dark { background-color: var(--burgundy-dark) !important; }
+.bg-burgundy-light { background-color: var(--burgundy-light) !important; }
+.bg-cream { background-color: var(--cream) !important; }
+.bg-cream-deep { background-color: var(--cream-deep) !important; }
+.bg-gold { background-color: var(--gold) !important; }
+.bg-gold-dark { background-color: var(--gold-dark) !important; }
+.bg-gold-light { background-color: var(--gold-light) !important; }
+
+.text-burgundy { color: var(--burgundy) !important; }
+.text-burgundy-dark { color: var(--burgundy-dark) !important; }
+.text-burgundy-light { color: var(--burgundy-light) !important; }
+.text-cream { color: var(--cream) !important; }
+.text-cream-deep { color: var(--cream-deep) !important; }
+.text-gold { color: var(--gold) !important; }
+.text-gold-dark { color: var(--gold-dark) !important; }
+.text-gold-light { color: var(--gold-light) !important; }
+
+.border-gold { border-color: var(--gold) !important; }
+.border-gold-dark { border-color: var(--gold-dark) !important; }
+.border-gold-light { border-color: var(--gold-light) !important; }
+.border-burgundy { border-color: var(--burgundy) !important; }
+
+.font-fuggles { font-family: var(--font-fuggles) !important; }
+.font-serif { font-family: var(--font-serif) !important; }
+.font-sans { font-family: var(--font-sans) !important; }
+
+/* Custom Luxury Overlays */
+.luxury-overlay {
+  background-image: radial-gradient(rgba(207, 164, 93, 0.1) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.glass-panel {
+  background-color: rgba(251, 249, 244, 0.9) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(207, 164, 93, 0.25) !important;
+}
+
+.glass-panel-dark {
+  background-color: rgba(122, 12, 30, 0.92) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(207, 164, 93, 0.3) !important;
+}
+
+/* Base resets & transitions */
+* {
+  transition: all 0.3s ease;
+}
+
+/* Custom luxury scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--burgundy);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--burgundy-dark);
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* Animation utilities */
+.fade-enter-active, .fade-leave-active {
+  transition: opacity 0.4s ease;
+}
+.fade-enter-from, .fade-leave-to {
+  opacity: 0;
+}
+
+.slide-enter-active, .slide-leave-active {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.slide-enter-from {
+  transform: translateX(100%);
+}
+.slide-leave-to {
+  transform: translateX(100%);
+}
+
+/* Ken Burns effect for carousel */
+@keyframes kenburns {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.1); }
+}
+.ken-burns-img {
+  animation: kenburns 12s ease-out infinite alternate;
+}
+
+.btn-luxury {
+  background-color: var(--burgundy);
+  color: var(--cream) !important;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  padding: 0.55rem 1.6rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 12px rgba(112, 27, 44, 0.15);
+}
+.btn-luxury:hover {
+  background-color: var(--gold);
+  color: var(--burgundy-dark) !important;
+  border-color: var(--gold);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(179, 142, 70, 0.3);
+}
+.btn-luxury:active {
+  transform: translateY(0);
+}
+
+.btn-luxury-outline {
+  background-color: transparent;
+  color: var(--gold) !important;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  padding: 0.55rem 1.6rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-luxury-outline:hover {
+  background-color: var(--gold);
+  color: var(--burgundy-dark) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(179, 142, 70, 0.25);
+}
+.btn-luxury-outline:active {
+  transform: translateY(0);
+}
+
+.btn-luxury-gold {
+  background-color: var(--gold);
+  color: var(--burgundy-dark) !important;
+  border: 1px solid var(--gold-dark);
+  border-radius: 30px;
+  padding: 0.55rem 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 12px rgba(179, 142, 70, 0.2);
+}
+.btn-luxury-gold:hover {
+  background-color: var(--gold-dark);
+  color: var(--cream) !important;
+  border-color: var(--gold-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(129, 98, 39, 0.35);
+}
+.btn-luxury-gold:active {
+  transform: translateY(0);
+}
+
+/* Watermark styles */
+.watermark-text {
+  font-family: 'Fuggles', cursive;
+  user-select: none;
+  pointer-events: none;
+}
